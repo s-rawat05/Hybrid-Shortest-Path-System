@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== DESIGN SYSTEM ===== */
+
+:root {
+  --primary: #06b6d4;
+  --secondary: #8b5cf6;
+  --bg-main: #020617;
+  --surface: rgba(255,255,255,0.05);
+}
+
+/* ===== GLOBAL ===== */
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #020617, #000);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== GLASS CARD ===== */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+}
+
+/* ===== PREMIUM SHADOW ===== */
+.shadow-glow {
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.15);
+}
+a {
+  text-decoration: none;
+}
